@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2C4034"/>
+  <path d="M0 630 L0 480 Q300 420 600 470 T1200 450 L1200 630 Z" fill="#1F3026"/>
+  <path d="M140 400 L320 160 L500 400 Z" fill="#C8552E"/>
+  <rect x="290" y="360" width="60" height="40" fill="#F6F5F0" opacity="0.85"/>
+  <text x="560" y="280" font-family="Georgia, serif" font-size="140" fill="#F6F5F0">Trehus</text>
+  <text x="562" y="345" font-family="Georgia, serif" font-size="42" font-style="italic" fill="#E8976F">wood, stove, and silence</text>
+  <text x="562" y="430" font-family="Arial, sans-serif" font-size="25" fill="#E8976F" letter-spacing="6">CABIN RENTAL · HEMSEDAL · NORWAY</text>
+  <text x="562" y="500" font-family="Arial, sans-serif" font-size="21" fill="#DDD2BC">Three wooden cabins · wood stoves · since 1961</text>
+</svg>
