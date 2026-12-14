@@ -13,29 +13,32 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="home">
   <header id="site-header" data-page="home"></header>
 
   <main>
     <!-- HERO -->
     <section class="hero">
-      <div class="hero-media">
-        <img src="/trehus/img/hero-cabin.jpg" alt="Warm wooden cabin interior with a stove and rustic decor" width="1800" height="2700" />
-      </div>
-      <div class="hero-content">
-        
-        <h1>Wood, stove,<br /><em>and silence.</em></h1>
-        <p class="lede">Family-run cabin rental, Hemsedal, Norway. Three cabins at the edge of the forest, thirty minutes from the lifts and ten from the lake. Built by our grandfather, kept by us, warmed by wood — never by a thermostat.</p>
-        <div class="hero-actions">
-          <a class="btn btn-ember" href="/trehus/cabins.html">The cabins</a>
-          <a class="btn btn-ghost" href="/trehus/seasons.html">Seasons</a>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1>Wood, stove,<br /><em>and silence.</em></h1>
+          <p class="lede">Family-run cabin rental, Hemsedal, Norway. Three cabins at the edge of the forest, thirty minutes from the lifts and ten from the lake. Built by our grandfather, kept by us, warmed by wood — never by a thermostat.</p>
+          <div class="hero-actions">
+            <a class="btn btn-ember" href="/trehus/cabins.html">The cabins</a>
+            <a class="btn btn-ghost" href="/trehus/seasons.html">Seasons</a>
+          </div>
         </div>
+        <aside class="hero-card" aria-label="Trehus fact">
+          <span class="card-label">Tonight's forecast</span>
+          <span class="card-big">−4°</span>
+          <span class="card-cap">clear skies, the stove<br />will earn its keep</span>
+        </aside>
       </div>
-      <aside class="hero-card" aria-label="Trehus fact">
-        <span class="card-label">Tonight's forecast</span>
-        <span class="card-big">−4°</span>
-        <span class="card-cap">clear skies, the stove<br />will earn its keep</span>
-      </aside>
+      <div class="hero-row">
+        <figure class="hr-tall"><img src="/trehus/img/hero-cabin.jpg" alt="Warm wooden cabin interior with a stove and rustic decor" width="1800" height="2700" /></figure>
+        <figure class="hr-mid"><img src="/trehus/img/mountain-cabin.jpg" alt="A wooden cabin with a porch overlooking a mountain lake" width="1200" height="796" /></figure>
+        <figure class="hr-low"><img src="/trehus/img/village-snow.jpg" alt="Snow-covered cabins among pine trees in Hemsedal" width="1200" height="800" /></figure>
+      </div>
     </section>
 
     <!-- THE THREE -->
