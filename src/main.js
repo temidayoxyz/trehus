@@ -107,7 +107,7 @@ export function renderFooter() {
       </div>
       <div class="footer-bottom">
         <span>© 2026 Trehus hytteutleie. Wood, stove, and silence.</span>
-        <span class="stove">−4° tonight · the stove will earn its keep</span>
+        <span class="stove">−4° tonight, the stove will earn its keep</span>
       </div>
     </div>
   `

@@ -39,7 +39,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.12; }
 
-h1 em, h2 em { font-style: italic; color: var(--ember); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--ember); color: var(--snow); }
 
@@ -99,11 +99,10 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--ember);
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -120,7 +119,6 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-soft);
   padding: 0.3rem 0;
   position: relative;
@@ -202,7 +200,6 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.95rem 2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -252,7 +249,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(31, 48, 38, 0.93) 0%, rgba(31, 48, 38, 0.35) 55%, rgba(31, 48, 38, 0.5) 100%);
+  background: rgba(31,48,38,0.78);
 }
 
 .hero-content {
@@ -264,9 +261,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--ember);
   margin-bottom: 1.1rem;
   font-weight: 600;
@@ -300,15 +296,13 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   display: grid;
   gap: 0.2rem;
   -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
   transform: rotate(-1.5deg);
 }
 
 .card-label {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: #E8976F;
 }
 
@@ -364,7 +358,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .cabin-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
 
-.cabin-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s; }
+.cabin-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 300ms; }
 
 .cabin-card:hover .cabin-img img { transform: scale(1.05); }
 
@@ -390,9 +384,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .cmeta {
   display: block;
   margin: 0 1.6rem;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--ember);
   font-weight: 600;
 }
@@ -527,8 +520,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--pine-dim), var(--pine));
+  background: var(--pine-dim);
 }
 
 .page-hero h1 {
@@ -538,8 +530,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .page-hero .lede { color: var(--ink-soft); max-width: 52ch; }
 
-.page-hero-seasons { background: linear-gradient(180deg, #D9D9C8, var(--pine)); }
-.page-hero-contact { background: linear-gradient(180deg, #DCD2C2, var(--pine)); }
+.page-hero-seasons { background: rgba(217,217,200,0.78); }
+.page-hero-contact { background: rgba(220,210,194,0.78); }
 
 /* ── Cabins detail ── */
 
@@ -557,16 +549,15 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .cdetail-img { overflow: hidden; }
 
-.cdetail-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 0.7s; }
+.cdetail-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 300ms; }
 
 .cdetail:hover .cdetail-img img { transform: scale(1.04); }
 
 .cd-tag {
   display: inline-block;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   color: var(--snow);
   background: var(--ember);
   padding: 0.35rem 0.8rem;
@@ -652,16 +643,15 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .srow-img { overflow: hidden; }
 
-.srow-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 0.7s; }
+.srow-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 300ms; }
 
 .srow:hover .srow-img img { transform: scale(1.04); }
 
 .srow-tag {
   display: inline-block;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   color: var(--snow);
   background: var(--forest);
   padding: 0.35rem 0.8rem;
@@ -694,9 +684,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--ember);
   font-weight: 600;
 }
@@ -716,7 +705,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--ember);
 }
 
@@ -749,8 +738,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible { opacity: 1; transform: none; }
@@ -785,9 +774,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .footer-cols { display: flex; gap: 4rem; flex-wrap: wrap; }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--ember);
   margin-bottom: 1rem;
   font-weight: 600;
